@@ -7,6 +7,8 @@
 
 # raft-go
 
+[![CI](https://github.com/sahnia3/raft-go/actions/workflows/ci.yml/badge.svg)](https://github.com/sahnia3/raft-go/actions/workflows/ci.yml) ![Go Version](https://img.shields.io/badge/go-1.22-00ADD8?logo=go) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+
 **A from-scratch implementation of the Raft consensus algorithm in Go.**
 
 Three Raft nodes running a replicated key-value store. Leader election, log replication, heartbeats, and follower redirection — all driven by HTTP+JSON RPC between nodes. Built strictly to the [Ongaro & Ousterhout 2014 paper](https://raft.github.io/raft.pdf), §5.1 through §5.4, with no third-party Raft library involved.
